@@ -4,7 +4,7 @@
   :author "Yukari Hafner <shinmera@tymoon.eu>"
   :maintainer "Yukari Hafner <shinmera@tymoon.eu>"
   :description "LDAP backend for the Lichat server profiles."
-  :homepage "https://github.com/Shirakumo/lichat-ldap"
+  :homepage "https://shirakumo.org/project/lichat-ldap"
   :serial T
   :components ((:file "package")
                (:file "ldap")
